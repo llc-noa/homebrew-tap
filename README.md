@@ -7,8 +7,12 @@ NOA, LLC が配布している macOS アプリを、Homebrew でインストー�
 yt-dlp を使って動画をダウンロードする macOS アプリです。yt-dlp と ffmpeg も一緒にインストールされます。
 
 ```sh
+brew tap llc-noa/tap
+brew trust llc-noa/tap
 brew install --cask llc-noa/tap/youtube-downloader
 ```
+
+Homebrew は、公式以外の tap を `brew trust` で信頼すると登録するまで読み込みません。2 行目は最初の 1 回だけ必要です。
 
 - アップデート: `brew upgrade --cask youtube-downloader`
 - アンインストール: `brew uninstall --cask youtube-downloader`（設定ファイルも消すときは `--zap` を付ける）
