@@ -8,7 +8,7 @@ cask "youtube-downloader" do
   homepage "https://github.com/llc-noa/homebrew-tap"
 
   depends_on formula: ["yt-dlp", "ffmpeg"]
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "YouTube Downloader.app"
 
